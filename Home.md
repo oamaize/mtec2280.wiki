@@ -1,5 +1,8 @@
 Welcome to the mtec2280 wiki!
-# bentley meeker
-## employment
-[google](http://www.google.com)
-![arduino image](http://files.tested.com/photos/2013/06/12/48912-arduinouno_r3_front.jpg)
+
+My Final Project 
+
+Monty Hall Game Recreation
+ - We recreated the monty hall game show! 
+ - Here is the Python Code: [Code](https://github.com/oamaize/mtec2280/blob/master/pygameFinal.py)
+ - Here is the Arduino Code that triggers the tunes after receiving signals from Python: [Arduino Code](https://github.com/oamaize/mtec2280/tree/master/montyHallSound)
